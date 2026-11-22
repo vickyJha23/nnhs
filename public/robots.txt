@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# [REPLACE example.com WITH THE LIVE DOMAIN]
+Sitemap: https://www.example.com/sitemap.xml
