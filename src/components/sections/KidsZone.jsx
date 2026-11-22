@@ -564,9 +564,9 @@ export default function KidsZone() {
           </span>
         </p>
 
-        <div className="mt-8 grid gap-6 lg:grid-cols-[300px_1fr]">
-          {/* Game menu */}
-          <nav aria-label="Choose a game">
+        <div className="mt-8 grid grid-cols-1 gap-6 lg:grid-cols-[300px_minmax(0,1fr)]">
+          {/* Game menu — min-w-0 keeps the horizontal scroller from widening the page on mobile */}
+          <nav aria-label="Choose a game" className="min-w-0">
             <ul className="no-scrollbar -mx-4 flex gap-3 overflow-x-auto px-4 pb-2 lg:mx-0 lg:flex-col lg:overflow-visible lg:px-0 lg:pb-0">
               {GAMES.map((g) => (
                 <li key={g.id} className="shrink-0 lg:shrink">
@@ -590,7 +590,7 @@ export default function KidsZone() {
           </nav>
 
           {/* Active game */}
-          <div ref={panelRef} className="scroll-mt-40 overflow-hidden rounded-[1.75rem] border border-stone bg-white shadow-[0_30px_60px_-40px_rgb(11_31_58/0.5)]">
+          <div ref={panelRef} className="min-w-0 scroll-mt-40 overflow-hidden rounded-[1.75rem] border border-stone bg-white shadow-[0_30px_60px_-40px_rgb(11_31_58/0.5)]">
             <div className={`flex flex-wrap items-center justify-between gap-3 bg-gradient-to-r px-6 py-4 text-white ${game.bg}`}>
               <h3 className="flex items-center gap-3 font-serif text-[1.5rem] text-white">
                 <span aria-hidden="true">{game.emoji}</span> {game.name}
