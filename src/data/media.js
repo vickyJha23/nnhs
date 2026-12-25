@@ -28,24 +28,8 @@ export const photo = (name, alt, extra = {}) => ({
   ...extra,
 })
 
-/**
- * HERO SLIDES — full-screen, high-resolution (2560px) free-licence photos
- * (Unsplash / Pexels licence) of Indian school life, chosen for flawless
- * quality at full-screen size. Replace with professional photos of NNHS when
- * available (2560px+ wide, subject on the right so the headline stays clear).
- */
-const hero = (name, alt) => ({
-  src: `/images/hero/${name}.webp`,
-  srcSet: `/images/hero/${name}-sm.webp 760w, /images/hero/${name}-md.webp 1280w, /images/hero/${name}.webp 2560w`,
-  alt,
-})
-
-export const heroSlides = [
-  { caption: 'Digital Learning Lab', image: hero('hero-computer-lab', 'Students in uniform learning in a modern digital computer lab') },
-  { caption: 'Hands-on STEM Learning', image: hero('hero-stem-lab', 'Students building a project together in a STEM lab') },
-  { caption: 'A Love for Reading', image: hero('hero-library', 'Children reading together in a bright, modern library') },
-  { caption: 'Curious About the World', image: hero('hero-globe', 'Students exploring a globe in the library') },
-]
+/** Home page hero — shown whole (never cropped), so keep it a wide landscape photo. */
+export const heroPhoto = school('fancy-dress-group', 'New National High School children in fancy dress, posing together on campus')
 
 /** Goddess Saraswati on her hamsa (swan) — painting, 1895, public domain (Wikimedia Commons). */
 export const saraswati = {
@@ -57,10 +41,9 @@ export const saraswati = {
 }
 
 export const media = {
-  hero: heroSlides[0].image,
   aboutMain: school('science-exhibition', 'Students presenting a science experiment at the school science exhibition'),
   aboutSecondary: school('campus-building', 'The New National High School building in Boisar (W)'),
-  academics: school('smart-class', 'A teacher taking a digital smart-class lesson'),
+  academics: school('classroom', 'Students at their desks in a classroom'),
   admissions: school('girl-artwork', 'A student proudly showing her artwork in class'),
   studentLife: school('folk-dance', 'Students performing a folk dance at the Annual Day'),
   contact: school('student-campus', 'Student in front of the New National High School building'),

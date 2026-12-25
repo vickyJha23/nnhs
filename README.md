@@ -21,7 +21,7 @@ Requires Node 20+.
 
 ## Photos
 
-**Hero (top of the home page):** four academic, high-resolution (2560px) free-licence Pexels photos: a digital computer lab, a STEM lab, a library and students with a globe, in `public/images/hero/`. They are used because the school's own images are video frames that aren't sharp enough at full-screen size. They are **not photos of NNHS**. Replace them with professional NNHS photos when available: 2560px or wider, with the subject on the right so the headline stays clear. Edit `heroSlides` in `src/data/media.js`.
+**Hero (top of the home page):** the school's own fancy-dress group photo, `public/images/school/fancy-dress-group.webp`. It is shown whole, with the headline below it. To change it, edit `heroPhoto` in `src/data/media.js` and use a wide landscape photo.
 
 **Maa Saraswati:** the painting is *"Saraswati on Hamsa"* (1895). It is in the **public domain** (from Wikimedia Commons) and is stored at `public/images/saraswati*.webp`.
 
@@ -55,28 +55,11 @@ Most images are frames from 1280×720 videos. For a sharper look, replace them o
 1. **Question Papers**: SSC papers by year. Phones show compact rows with PDF and View buttons.
 2. **Study Resources**: official links, checked live (Maharashtra Board, e-Balbharati, DIKSHA, NCERT, SWAYAM, the school's YouTube channel)
 3. **Exam Preparation**: subject tips, an exam-day checklist and a weekly planner
-4. **Focus Tools**:
-   - a Pomodoro focus timer (25/5/15 minutes, progress ring, an on-screen "Time's up" message with no sound)
-   - a Word of the Day
-   - Today's Goals: a checklist saved on the device, with confetti when everything is done
-5. **Play Zone** (Classes 5–10):
-   - thought of the day
-   - a 5-question quiz
-   - a **60-second Math Sprint**, with the best score saved on the device
-   - flip-card facts
-   - Red Day polaroids from the school's Facebook page
-6. **Kids Zone** (Nursery–Class 4):
-   - **Memory Match**: flip cards to find pairs
-   - **Count & Learn**: count the pictures and pick the number
-   - **ABC Cards**: A–Z, each with a word and picture
-   - **Drawing Board**: draw with colours and brush sizes, then save the picture
-   - a "good habit of the day"
-   - The games run in the browser and collect no personal information.
-7. **Help**: a strip to call or WhatsApp the school
+4. **Help**: a strip to call or WhatsApp the school
 
 Phones also get a **Students** button in the bottom bar, and the section tab bar scrolls to keep the current section visible.
 
-Edit the content in `src/data/studentZoneData.js`, `src/data/funZoneData.js`, `src/data/wordsData.js` and `src/components/sections/KidsZone.jsx`.
+Edit the content in `src/data/studentZoneData.js`.
 
 ### SSC previous year papers
 
@@ -166,7 +149,7 @@ Each photo slot currently shows a branded placeholder that names the photo it ne
    ```
 4. Write a meaningful `alt`. Screen readers read it aloud, and Google Images uses it.
 
-**Hero photo:** set `media.hero.src` in `src/data/media.js`. The homepage then switches from the crest layout to a full-width photo layout.
+**Hero photo:** edit `heroPhoto` in `src/data/media.js`.
 
 **Gallery:** add entries to `src/data/galleryData.js` with the photo's real `w` and `h` (its pixel size). This keeps every photo in its true proportions, so nothing is stretched or awkwardly cropped.
 

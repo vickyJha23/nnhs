@@ -32,13 +32,15 @@ export default function AboutIntro({ showButton = true, headingAs = 'h2', image 
   const Tag = headingAs
   return (
     <section className="section overflow-hidden" aria-labelledby="about-title">
-      <div className="container-x grid items-center gap-16 lg:grid-cols-2 lg:gap-20">
-          <div className="relative pr-4 sm:pr-10">
-            <div data-reveal="image" className="overflow-hidden rounded-2xl">
-              <SmartImage image={image} ratio={imageRatio} />
+      <div className={`container-x ${image ? 'grid items-center gap-16 lg:grid-cols-2 lg:gap-20' : 'max-w-4xl'}`}>
+        {image && (
+            <div className="relative pr-4 sm:pr-10">
+              <div data-reveal="image" className="overflow-hidden rounded-2xl">
+                <SmartImage image={image} ratio={imageRatio} />
+              </div>
+              <YearsBadge />
             </div>
-            <YearsBadge />
-          </div>
+        )}
 
         <div className="pt-6 lg:pt-0">
           <p className="eyebrow" data-reveal>

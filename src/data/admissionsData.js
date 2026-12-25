@@ -14,7 +14,6 @@ export const requiredDocuments = [
   'Recent passport-size photographs',
   'Aadhaar card (child and parent)',
   'Previous school leaving certificate & report card (if applicable)',
-  '[CONFIRM FULL DOCUMENT LIST]',
 ]
 
 export const admissionFaqs = [
@@ -24,7 +23,7 @@ export const admissionFaqs = [
   { q: 'Where is the school located?', a: 'Ramchandra Nagar, Ranishigaon Road, Katkarpada Road, Ganesh Nagar, Boisar (W), Palghar 401501 — use “Get Directions” on the Contact page for Google Maps navigation.' },
   { q: 'What are the school timings?', a: 'The school opens at 7:00 AM (as listed on Google Maps). Please contact the office for class-wise timings.' },
   { q: 'Is the campus accessible?', a: 'Yes — Google Maps lists a wheelchair-accessible entrance, seating, toilet and parking.' },
-  { q: 'What is the fee structure?', a: 'Please contact the school office for the current fee structure. [ADD DETAILS OR KEEP AS IS]' },
+  { q: 'What is the fee structure?', a: 'Please contact the school office for the current fee structure.' },
   { q: 'Can we visit the school before applying?', a: 'Absolutely — call or message us on WhatsApp and we’ll arrange a convenient time for a campus visit.' },
 ]
 

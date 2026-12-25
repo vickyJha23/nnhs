@@ -21,7 +21,6 @@ export const galleryItems = [
   g('girl-artwork', 'Student showing her artwork in class', 'Classrooms', 1280, 720),
   g('drawing-competition', 'Drawing competition entry', 'Students', 1080, 1056),
   g('annual-day-kids', 'Little ones on stage at the Annual Day', 'Events', 1280, 720),
-  g('smart-class', 'Smart-class lesson', 'Classrooms', 1080, 960),
   g('sports-drill', 'Drill on the school ground', 'Sports', 1080, 960),
   g('maharashtrian-dance', 'Traditional Maharashtrian performance', 'Celebrations', 1280, 720),
   g('picnic', 'School picnic', 'Students', 1080, 1056),

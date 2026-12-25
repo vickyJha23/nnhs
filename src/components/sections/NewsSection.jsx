@@ -6,7 +6,7 @@ import { getEvents } from '../../services/contentService'
 import { hasPlaceholder } from '../../utils/content'
 
 /** `hidePlaceholders` keeps unfinished cards off the home page until real news is added. */
-export default function NewsSection({ limit = 3, showButton = true, heading = 'h2', hidePlaceholders = true }) {
+export default function NewsSection({ limit = 3, showButton = true, heading = 'h2', hidePlaceholders = true, showHeading = true }) {
   const items = getEvents()
     .filter((e) => !hidePlaceholders || !hasPlaceholder(e.title))
     .slice(0, limit)
@@ -14,7 +14,7 @@ export default function NewsSection({ limit = 3, showButton = true, heading = 'h
   return (
     <section className="section bg-white" aria-labelledby="news-title">
       <div className="container-x">
-        <div className="flex flex-col justify-between gap-8 md:flex-row md:items-end">
+        <div className={showHeading ? 'flex flex-col justify-between gap-8 md:flex-row md:items-end' : 'sr-only'}>
           <SectionHeading id="news-title" as={heading} eyebrow="News & Events" title="Life at school, as it happens" />
           {showButton && (
             <div data-reveal>

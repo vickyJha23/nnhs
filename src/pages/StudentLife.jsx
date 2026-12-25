@@ -1,7 +1,6 @@
 import PageHero from '../components/ui/PageHero'
 import SectionHeading from '../components/ui/SectionHeading'
 import SmartImage from '../components/ui/SmartImage'
-import VideoReels from '../components/sections/VideoReels'
 import AdmissionCTA from '../components/sections/AdmissionCTA'
 import { studentLife } from '../data/studentLifeData'
 import { media } from '../data/media'
@@ -44,7 +43,6 @@ export default function StudentLife() {
         </div>
       </section>
 
-      <VideoReels />
 
       <AdmissionCTA />
     </>

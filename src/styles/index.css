@@ -832,26 +832,28 @@
     padding-bottom: 4rem;
   }
 }
-/* Horizontal swipe rows on phones, normal grids from sm/md up */
-.swipe-row {
-  display: flex;
-  gap: 1rem;
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
-  scrollbar-width: none;
-  margin-inline: -1rem;
-  padding: 0.25rem 1rem 1rem;
-  scroll-padding-inline: 1rem;
-}
-.swipe-row::-webkit-scrollbar {
-  display: none;
-}
-.swipe-row > * {
-  flex: 0 0 82%;
-  scroll-snap-align: start;
-}
-@media (min-width: 640px) {
+@layer components {
+  /* Horizontal swipe rows on phones, normal grids from sm/md up */
+  .swipe-row {
+    display: flex;
+    gap: 1rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    margin-inline: -1rem;
+    padding: 0.25rem 1rem 1rem;
+    scroll-padding-inline: 1rem;
+  }
+  .swipe-row::-webkit-scrollbar {
+    display: none;
+  }
   .swipe-row > * {
-    flex-basis: 46%;
+    flex: 0 0 82%;
+    scroll-snap-align: start;
+  }
+  @media (min-width: 640px) {
+    .swipe-row > * {
+      flex-basis: 46%;
+    }
   }
 }

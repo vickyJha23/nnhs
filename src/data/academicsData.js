@@ -22,7 +22,7 @@ export const stages = [
     range: 'Nursery · Jr. KG · Sr. KG',
     focus:
       'Play-based learning that builds language, early numbers, fine motor skills and the confidence to explore in a warm, secure setting.',
-    subjects: 'Nursery · Jr. KG · Sr. KG — pre-primary section listed in UDISE+',
+    subjects: 'Language · Early numbers · Motor skills · Play activities',
   },
   {
     key: 'primary',
@@ -31,7 +31,7 @@ export const stages = [
     range: 'Classes 1 – 4',
     focus:
       'Strong reading, writing and number skills, with environmental studies, art and physical education that make learning joyful.',
-    subjects: 'English · Marathi · Hindi · Mathematics · EVS · Art · PE (as per State Board)',
+    subjects: 'English · Marathi · Hindi · Mathematics · EVS · Art · PE',
   },
   {
     key: 'upper-primary',
@@ -52,20 +52,3 @@ export const stages = [
     subjects: 'English · Hindi · Marathi · Algebra · Geometry · Science 1 & 2 · History & Political Science · Geography — SSC Board',
   },
 ]
-
-export const beyondTextbooks = [
-  { icon: 'FlaskConical', title: 'Projects', text: 'Individual and group projects that turn lessons into something students make and present.' },
-  { icon: 'Hand', title: 'Experiential Learning', text: 'Demonstrations, activities and observation that make abstract ideas concrete.' },
-  { icon: 'Monitor', title: 'Technology', text: 'Purposeful use of digital tools to support understanding and build basic digital skills.' },
-  { icon: 'MessagesSquare', title: 'Communication', text: 'Recitation, speeches and class presentations that grow confidence in speaking.' },
-  { icon: 'Puzzle', title: 'Problem Solving', text: 'Reasoning tasks and real-world questions that teach children how to think, not what to think.' },
-  { icon: 'Palette', title: 'Creative Expression', text: 'Art, craft, music and performance as a natural part of the school week.' },
-]
-
-export const development = [
-  { title: 'Academic Growth', points: ['Strong fundamentals in every subject', 'Regular assessment and feedback', 'Remedial support where needed'] },
-  { title: 'Personal Growth', points: ['Discipline and good habits', 'Confidence and communication', 'Respect, empathy and responsibility'] },
-]
-
-/** Results — add only verified board results here. Leave empty to show a placeholder. */
-export const results = []

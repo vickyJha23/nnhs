@@ -1,12 +1,9 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { AlertTriangle, ArrowUpRight, BookMarked, BookOpen, CalendarDays, CheckCircle2, Download, ExternalLink, FileText, Gamepad2, LifeBuoy, Lightbulb, Link2, Phone, Search, Smile, Timer } from 'lucide-react'
+import { AlertTriangle, ArrowUpRight, BookMarked, BookOpen, CalendarDays, CheckCircle2, Download, ExternalLink, FileText, LifeBuoy, Lightbulb, Link2, Phone, Search } from 'lucide-react'
 import PageHero from '../components/ui/PageHero'
 import SectionHeading from '../components/ui/SectionHeading'
 import Button from '../components/ui/Button'
 import Tilt3D from '../components/fx/Tilt3D'
-import FunZone from '../components/sections/FunZone'
-import FocusTools from '../components/sections/FocusTools'
-import KidsZone from '../components/sections/KidsZone'
 import { WhatsAppIcon } from '../components/ui/BrandIcons'
 import { sscPapers, sscSourceAllYears, sscSubjects, sscYears } from '../data/sscPapersData'
 import { examChecklist, resources, subjectTips, weeklyPlan } from '../data/studentZoneData'
@@ -20,9 +17,6 @@ const SECTIONS = [
   { id: 'papers', label: 'Question Papers', icon: FileText, desc: `${sscYears.length * sscSubjects.length} SSC papers · ${sscYears.length} years`, color: 'from-crimson to-crimson-deep' },
   { id: 'resources', label: 'Study Resources', icon: Link2, desc: 'Official textbooks & learning sites', color: 'from-ink-3 to-ink' },
   { id: 'prep', label: 'Exam Preparation', icon: Lightbulb, desc: 'Tips, checklist & weekly planner', color: 'from-[#1f8f4e] to-[#156b3a]' },
-  { id: 'focus', label: 'Focus Tools', icon: Timer, desc: 'Timer, word of the day & goals', color: 'from-[#1f5fa8] to-ink-3' },
-  { id: 'fun', label: 'Play Zone', icon: Gamepad2, desc: 'Quiz, maths sprint & facts', color: 'from-saffron to-[#c46a0c]' },
-  { id: 'kids', label: 'Kids Zone', icon: Smile, desc: 'Games for Nursery–Class 4', color: 'from-[#e8475f] to-[#b8324a]' },
 ]
 
 /** Highlights the sub-nav tab for the section in view. */
@@ -266,7 +260,7 @@ function Prep() {
 export default function StudentZone() {
   useSeo({
     title: 'Student Zone — SSC Papers, Resources & Exam Prep',
-    description: 'NNHS Student Zone: Maharashtra SSC (Class 10) previous year question papers 2022–2026 (English medium), official study resources, exam preparation tips and fun learning.',
+    description: 'NNHS Student Zone: Maharashtra SSC (Class 10) previous year question papers 2022–2026 (English medium), official study resources, and exam preparation tips.',
     path: '/student-zone',
   })
   const active = useActiveSection(useMemo(() => SECTIONS.map((s) => s.id), []))
@@ -288,10 +282,10 @@ export default function StudentZone() {
         breadcrumb="Student Zone"
         eyebrow={`${greeting}, student! 👋`}
         title="Everything students need, in one place"
-        intro="Board papers, trusted study resources, focus tools, a Play Zone for older students and a Kids Zone for our youngest learners."
+        intro="Board papers, trusted study resources and exam preparation tips."
         image={img('girl-artwork', 'Student working in class')}
       >
-        <ul className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-3 xl:grid-cols-6">
+        <ul className="mt-10 grid gap-3 sm:grid-cols-3">
           {SECTIONS.map(({ id, label, icon: Icon, desc, color }) => (
             <li key={id}>
               <a href={`#${id}`} className="group flex h-full flex-col rounded-2xl border border-white/15 bg-white/[0.08] p-3.5 backdrop-blur-md transition-all duration-300 hover:-translate-y-1 hover:bg-white/[0.14] sm:p-5">
@@ -325,11 +319,6 @@ export default function StudentZone() {
       <Papers />
       <Resources />
       <Prep />
-      <FocusTools />
-      <div id="fun" className="scroll-mt-32">
-        <FunZone />
-      </div>
-      <KidsZone />
 
       {/* Help strip */}
       <section className="pb-20" aria-labelledby="help-title">

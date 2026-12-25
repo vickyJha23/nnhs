@@ -12,7 +12,7 @@ export default function News() {
   return (
     <>
       <PageHero breadcrumb="News & Events" eyebrow="News & Events" title="What’s happening at school" intro="Announcements, events and updates for parents and students." image={media.news} />
-      <NewsSection limit={50} showButton={false} hidePlaceholders={false} />
+      <NewsSection limit={50} showButton={false} showHeading={false} hidePlaceholders={false} />
     </>
   )
 }
