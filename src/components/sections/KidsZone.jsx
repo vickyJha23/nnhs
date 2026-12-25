@@ -618,7 +618,7 @@ export default function KidsZone() {
         </div>
 
         <p className="mt-8 flex items-center justify-center gap-2 text-center text-[0.82rem] text-muted">
-          <ShapesIcon size={16} aria-hidden="true" /> For parents: these games run entirely in the browser, have no sounds or ads, and collect no personal information. Stars are saved only on this device.
+          <ShapesIcon size={16} className="shrink-0" aria-hidden="true" /> For parents: these games run entirely in the browser, have no sounds or ads, and collect no personal information. Stars are saved only on this device.
         </p>
       </div>
     </section>

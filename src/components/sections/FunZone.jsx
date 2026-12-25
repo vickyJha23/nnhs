@@ -180,7 +180,7 @@ export default function FunZone() {
               ))}
             </div>
           </div>
-          <div className="space-y-6" data-reveal="right">
+          <div className="flex flex-col gap-6" data-reveal="right">
             <Tilt3D max={4} scale={1.005} className="rounded-3xl">
               <QuizGame />
             </Tilt3D>

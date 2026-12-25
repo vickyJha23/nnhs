@@ -71,7 +71,7 @@ export default function MathSprint() {
   }
 
   return (
-    <div className="relative flex h-full flex-col overflow-hidden rounded-3xl bg-gradient-to-br from-[#1f5fa8] to-ink p-6 text-white shadow-[0_30px_60px_-30px_rgb(11_31_58/0.8)] sm:p-8">
+    <div className="relative flex flex-1 flex-col overflow-hidden rounded-3xl bg-gradient-to-br from-[#1f5fa8] to-ink p-6 text-white shadow-[0_30px_60px_-30px_rgb(11_31_58/0.8)] sm:p-8">
       {state === 'over' && score >= best && score > 0 && <Confetti pieces={110} />}
       <div className="flex items-center justify-between">
         <p className="flex items-center gap-2 text-[0.72rem] font-bold tracking-[0.2em] text-sun uppercase">
