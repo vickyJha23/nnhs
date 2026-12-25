@@ -5,6 +5,8 @@ import Crest3D from '../components/fx/Crest3D'
 import SaraswatiVandana from '../components/sections/SaraswatiVandana'
 import AboutIntro from '../components/sections/AboutIntro'
 import PrincipalMessage from '../components/sections/PrincipalMessage'
+import Leadership from '../components/sections/Leadership'
+import ClassroomVideo from '../components/sections/ClassroomVideo'
 import WhyChoose from '../components/sections/WhyChoose'
 import AdmissionCTA from '../components/sections/AdmissionCTA'
 import { media } from '../data/media'
@@ -46,7 +48,6 @@ export default function About() {
     { k: 'Type', v: school.schoolType },
     { k: 'Location', v: 'Boisar (W), Palghar' },
     { k: 'UDISE Code', v: school.udise },
-    { k: 'Head of School', v: school.principal.name },
     { k: 'In Marathi', v: school.marathiName },
   ].filter((f) => !isPlaceholder(f.v))
 
@@ -112,6 +113,8 @@ export default function About() {
       </section>
 
       <SaraswatiVandana />
+      <ClassroomVideo />
+      <Leadership />
       <PrincipalMessage />
       <WhyChoose />
       <AdmissionCTA />

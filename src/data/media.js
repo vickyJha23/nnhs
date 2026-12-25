@@ -59,7 +59,7 @@ export const saraswati = {
 export const media = {
   hero: heroSlides[0].image,
   aboutMain: school('science-exhibition', 'Students presenting a science experiment at the school science exhibition'),
-  aboutSecondary: school('school-building', 'The New National High School building in Boisar (W)'),
+  aboutSecondary: school('campus-building', 'The New National High School building in Boisar (W)'),
   academics: school('smart-class', 'A teacher taking a digital smart-class lesson'),
   admissions: school('girl-artwork', 'A student proudly showing her artwork in class'),
   studentLife: school('folk-dance', 'Students performing a folk dance at the Annual Day'),

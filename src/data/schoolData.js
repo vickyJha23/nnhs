@@ -42,12 +42,8 @@ export const school = {
 
   // ── People ──────────────────────────────────────────────────────────────────
   principal: {
-    // Head teacher as listed in the UDISE+ record (spelled "Sham Sundar Yadav" there). CONFIRM spelling & title.
-    name: 'Mr. Shyam Sundar Yadav',
-    title: 'Principal',
-    qualification: 'Head of School, New National High School',
-    // Put the photo in /public/images/ and set e.g. '/images/principal.webp'
-    photo: '',
+    title: 'Principal, Secondary Section',
+    photo: '/images/leadership/principal-secondary.webp',
   },
 
   // ── Contact ─────────────────────────────────────────────────────────────────
@@ -107,6 +103,13 @@ export const school = {
   /** From Google Maps "About" → Accessibility */
   accessibility: ['Wheelchair-accessible entrance', 'Wheelchair-accessible seating', 'Wheelchair-accessible toilet', 'Wheelchair-accessible parking'],
 }
+
+/** Leadership cards on the About page. Positions only, no personal names. */
+export const leadership = [
+  { role: 'Founder & Chairman', photo: '/images/leadership/chairman.webp' },
+  { role: school.principal.title, photo: school.principal.photo },
+  { role: 'Principal, Primary Section', photo: '/images/leadership/principal-primary.webp' },
+]
 
 /** Years since establishment — derived from the crest, so always accurate. */
 export const yearsOfService = () => new Date().getFullYear() - school.established

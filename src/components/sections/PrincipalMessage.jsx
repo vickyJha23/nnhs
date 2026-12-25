@@ -22,7 +22,7 @@ export default function PrincipalMessage({ id = 'principal' }) {
         <figure className="relative mx-auto mb-6 w-full max-w-md" data-reveal>
           <div className="absolute -inset-3 rounded-[1.75rem] border border-bronze/30" aria-hidden="true" />
           {p.photo ? (
-            <SmartImage image={{ src: p.photo, alt: `${p.name}, ${p.title} of ${school.name}` }} ratio="3/4" className="rounded-3xl" />
+            <SmartImage image={{ src: p.photo, alt: `${p.title}, ${school.name}` }} ratio="3/4" className="rounded-3xl" />
           ) : (
             // Until the principal's photo is added, show the crest on a formal navy panel
             <div className="bg-grain relative flex aspect-[3/4] items-center justify-center overflow-hidden rounded-3xl bg-crest-pattern">
@@ -31,8 +31,7 @@ export default function PrincipalMessage({ id = 'principal' }) {
             </div>
           )}
           <figcaption className="absolute right-4 -bottom-6 left-4 rounded-xl bg-white px-5 py-4 text-center shadow-xl">
-            <p className="font-serif text-[1.15rem] text-ink">{p.name}</p>
-            <p className="mt-0.5 text-[0.72rem] font-bold tracking-[0.18em] text-bronze-deep uppercase">{p.title}</p>
+            <p className="text-[0.72rem] font-bold tracking-[0.18em] text-bronze-deep uppercase">{p.title}</p>
           </figcaption>
         </figure>
 
@@ -56,7 +55,7 @@ export default function PrincipalMessage({ id = 'principal' }) {
           <div className="mt-8 flex items-center gap-4 pl-6 sm:pl-10" data-reveal>
             <TileBar size="sm" />
             <p className="text-[0.9rem] text-muted">
-              <span className="font-semibold text-ink">{p.name}</span> · {p.qualification}
+              <span className="font-semibold text-ink">{p.title}</span> · {school.name}
             </p>
           </div>
         </div>
