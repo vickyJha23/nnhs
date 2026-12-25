@@ -1,11 +1,11 @@
 import { useEffect, useRef, useState } from 'react'
 import { NavLink, useLocation } from 'react-router-dom'
-import { ArrowRight, Mail, Menu, Phone, X } from 'lucide-react'
+import { ArrowRight, Mail, Phone, X } from 'lucide-react'
 import Logo from '../ui/Logo'
 import Button from '../ui/Button'
 import TileBar from '../ui/TileBar'
 import { WhatsAppIcon } from '../ui/BrandIcons'
-import { mainNav } from '../../data/navigationData'
+import { DesktopNav, MobileNav } from './NavItems'
 import { school } from '../../data/schoolData'
 import { useScrolled } from '../../hooks/useScroll'
 import { isPlaceholder, mailHref, telHref } from '../../utils/content'
@@ -110,24 +110,7 @@ export default function Navbar() {
         <nav className={`container-x flex items-center justify-between gap-4 transition-all duration-500 ${solid ? 'h-[72px]' : 'h-[84px]'}`} aria-label="Main">
           <Logo light={!solid} compact={solid} />
 
-          <ul className="hidden items-center gap-0.5 xl:flex">
-            {mainNav
-              .filter((item) => item.to !== '/')
-              .map((item) => (
-                <li key={item.to}>
-                  <NavLink
-                    to={item.to}
-                    className={({ isActive }) =>
-                      `relative block px-2.5 py-2 text-[0.82rem] font-semibold transition-colors after:absolute after:inset-x-2.5 after:bottom-0.5 after:h-px after:origin-left after:scale-x-0 after:bg-current after:transition-transform after:duration-300 hover:after:scale-x-100 ${
-                        isActive ? 'after:scale-x-100' : ''
-                      } ${solid ? (isActive ? 'text-crimson' : 'text-ink hover:text-crimson') : isActive ? 'text-bronze-light' : 'text-white/90 hover:text-white'}`
-                    }
-                  >
-                    {item.short ?? item.label}
-                  </NavLink>
-                </li>
-              ))}
-          </ul>
+          <DesktopNav solid={solid} />
 
           <div className="flex items-center gap-2">
             <span className="hidden sm:block">
@@ -139,14 +122,19 @@ export default function Navbar() {
               ref={toggleRef}
               type="button"
               onClick={() => setOpen(true)}
-              className={`inline-flex h-11 w-11 items-center justify-center rounded-full transition-colors xl:hidden ${
-                solid ? 'text-ink hover:bg-sand' : 'text-white hover:bg-white/10'
+              className={`group inline-flex h-11 w-11 shrink-0 items-center justify-center gap-2.5 rounded-xl border transition-colors sm:w-auto sm:px-4 xl:hidden ${
+                solid ? 'border-ink bg-ink text-white hover:bg-ink-3' : 'border-white/30 bg-white/10 text-white backdrop-blur-md hover:bg-white hover:text-ink'
               }`}
               aria-label="Open menu"
               aria-expanded={open}
               aria-controls="mobile-menu"
             >
-              <Menu size={24} />
+              <span className="flex w-5 flex-col items-end gap-[5px]" aria-hidden="true">
+                <span className="h-0.5 w-5 rounded-full bg-current" />
+                <span className="h-0.5 w-3.5 rounded-full bg-current transition-all duration-300 group-hover:w-5" />
+                <span className="h-0.5 w-5 rounded-full bg-current" />
+              </span>
+              <span className="hidden text-[0.72rem] font-bold tracking-[0.18em] uppercase sm:block">Menu</span>
             </button>
           </div>
         </nav>
@@ -185,22 +173,7 @@ export default function Navbar() {
               <X size={24} />
             </button>
           </div>
-          <ul className="flex-1 px-5 py-4">
-            {mainNav.map((item, i) => (
-              <li key={item.to} className="border-b border-stone/70 last:border-0">
-                <NavLink
-                  to={item.to}
-                  tabIndex={open ? 0 : -1}
-                  className={({ isActive }) =>
-                    `flex items-center justify-between py-3.5 font-serif text-[1.3rem] transition-colors ${isActive ? 'text-crimson' : 'text-ink hover:text-crimson'}`
-                  }
-                >
-                  <span>{item.label}</span>
-                  <span className="font-sans text-[0.7rem] font-bold tracking-widest text-muted">{String(i + 1).padStart(2, '0')}</span>
-                </NavLink>
-              </li>
-            ))}
-          </ul>
+          <MobileNav onNavigate={() => setOpen(false)} />
           <div className="space-y-3 border-t border-stone bg-sand/60 p-5">
             {school.admissionsOpen && (
               <button

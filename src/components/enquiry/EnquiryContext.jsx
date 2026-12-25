@@ -5,7 +5,7 @@ import { ENQUIRY_EVENT, EnquiryCtx } from './enquiry-actions'
 const EnquiryModal = lazy(() => import('./EnquiryModal'))
 const AdmissionPoster = lazy(() => import('./AdmissionPoster'))
 
-/** Seconds after each page load before the "Admissions Open" poster appears. 0 = never. */
+/** Seconds before the "Admissions Open" poster appears, once per visit. 0 = never. */
 const POSTER_AFTER_SECONDS = 15
 const KEY = 'nnhs-admission-poster-seen'
 
@@ -43,11 +43,13 @@ export function EnquiryProvider({ children }) {
     return () => window.removeEventListener(ENQUIRY_EVENT, onOpen)
   }, [openEnquiry, openPoster])
 
-  // Shows the poster POSTER_AFTER_SECONDS after every page load (open/refresh).
-  // Navigating between pages inside the site does not restart the timer.
+  // Shows the poster once per browser session; the side tab reopens it.
   useEffect(() => {
-    if (!POSTER_AFTER_SECONDS || !school.admissionsOpen) return
-    const t = setTimeout(() => setModal((m) => m ?? 'poster'), POSTER_AFTER_SECONDS * 1000)
+    if (!POSTER_AFTER_SECONDS || !school.admissionsOpen || store.seen()) return
+    const t = setTimeout(() => {
+      store.mark()
+      setModal((m) => m ?? 'poster')
+    }, POSTER_AFTER_SECONDS * 1000)
     return () => clearTimeout(t)
   }, [])
 

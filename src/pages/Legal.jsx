@@ -35,7 +35,7 @@ export default function Legal({ kind }) {
   useSeo({ title: page.title, description: `${page.title} for the ${school.name} website.`, path: page.path })
   return (
     <>
-      <PageHero breadcrumb={page.title} title={page.title} intro={`Last updated: [ADD DATE]`} />
+      <PageHero breadcrumb={page.title} title={page.title} intro="Last updated: December 2026" />
       <section className="section">
         <div className="container-x max-w-3xl">
           {page.sections.map(([h, p]) => (

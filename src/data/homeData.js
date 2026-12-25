@@ -3,13 +3,6 @@
  * claims of results, awards or numbers. Edit freely.
  */
 
-export const trustPillars = [
-  { icon: 'BookOpenCheck', title: 'Academic Foundation', text: 'Clear concepts, steady practice, regular feedback.' },
-  { icon: 'Sprout', title: 'Holistic Growth', text: 'Arts, sport and activity alongside the classroom.' },
-  { icon: 'ShieldCheck', title: 'Safe & Caring', text: 'A disciplined, attentive environment for every child.' },
-  { icon: 'HeartHandshake', title: 'Strong Values', text: 'Respect, honesty and responsibility, every day.' },
-]
-
 export const aboutIntro = {
   eyebrow: 'About the School',
   heading: 'A Place to Learn. A Place to Grow.',
@@ -21,30 +14,3 @@ export const aboutIntro = {
   ],
   values: ['Knowledge', 'Character', 'Creativity', 'Confidence'],
 }
-
-export const whyChoose = [
-  {
-    title: 'Strong Academic Foundation',
-    text: 'Structured teaching, regular assessment and individual attention help every child build lasting understanding.',
-  },
-  {
-    title: 'Holistic Student Development',
-    text: 'Sports, arts, cultural programmes and activities sit alongside academics as part of a complete education.',
-  },
-  {
-    title: 'Dedicated Teachers',
-    text: 'Teachers who know their students well, and work closely with parents to support each child’s progress.',
-  },
-  {
-    title: 'A Modern Learning Environment',
-    text: 'Engaging lessons that connect concepts to real life and introduce children to technology with purpose.',
-  },
-  {
-    title: 'Values & Discipline',
-    text: 'Good habits, courtesy and self-discipline are nurtured every day — at assembly, in class and on the playground.',
-  },
-  {
-    title: 'Part of the Community',
-    text: 'A neighbourhood school in Boisar (W), serving local families with continuity and trust since 2009.',
-  },
-]

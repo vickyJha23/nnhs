@@ -1,8 +1,9 @@
 import Hero from '../components/sections/Hero'
+import NoticeBoard from '../components/sections/NoticeBoard'
+import PrincipalMessage from '../components/sections/PrincipalMessage'
 import AboutIntro from '../components/sections/AboutIntro'
 import { media } from '../data/media'
 import AcademicsPreview from '../components/sections/AcademicsPreview'
-import FacilitiesPreview from '../components/sections/FacilitiesPreview'
 import PhotoMarquee from '../components/sections/PhotoMarquee'
 import NewsSection from '../components/sections/NewsSection'
 import AdmissionCTA from '../components/sections/AdmissionCTA'
@@ -19,8 +20,9 @@ export default function Home() {
     <>
       <Hero />
       <AboutIntro image={media.aboutSecondary} imageRatio="4/3" />
+      <PrincipalMessage />
+      <NoticeBoard />
       <AcademicsPreview />
-      <FacilitiesPreview />
       <PhotoMarquee />
       <NewsSection />
       <AdmissionCTA tone="dark" />

@@ -17,12 +17,12 @@ export const requiredDocuments = [
 ]
 
 export const admissionFaqs = [
-  { q: 'Are admissions open for 2026–27?', a: 'Yes — admissions for the 2026–27 academic year are open from Nursery to Class 10, subject to seat availability. Send an enquiry or call the school office to begin.' },
-  { q: 'Which board and medium does the school follow?', a: 'New National High School is an English-medium school following the Maharashtra State Board, with students appearing for the SSC (Class 10) board examination. UDISE code 27361115625.' },
+  { q: 'Are admissions open for 2027–28?', a: 'Yes — admissions for the 2027–28 academic year are open from Nursery to Class 10, subject to seat availability. Send an enquiry or call the school office to begin.' },
+  { q: 'Which board and medium does the school follow?', a: 'New National High School is an English-medium school following the Maharashtra State Board, with students appearing for the SSC (Class 10) board examination.' },
   { q: 'Which classes does the school have?', a: 'Pre-primary (Nursery, Jr. KG, Sr. KG) through Class 10, in a co-educational setting.' },
-  { q: 'Where is the school located?', a: 'Ramchandra Nagar, Ranishigaon Road, Katkarpada Road, Ganesh Nagar, Boisar (W), Palghar 401501 — use “Get Directions” on the Contact page for Google Maps navigation.' },
-  { q: 'What are the school timings?', a: 'The school opens at 7:00 AM (as listed on Google Maps). Please contact the office for class-wise timings.' },
-  { q: 'Is the campus accessible?', a: 'Yes — Google Maps lists a wheelchair-accessible entrance, seating, toilet and parking.' },
+  { q: 'Where is the school located?', a: 'Ramchandra Nagar, Ranishigaon Road, Katkarpada Road, Ganesh Nagar, Boisar (W), Palghar 401501 — use “Get Directions” on the Contact page to find your way.' },
+  { q: 'What are the school timings?', a: 'The school opens at 7:00 AM. Please contact the office for class-wise timings.' },
+  { q: 'Is the campus accessible?', a: 'Yes — the campus has a wheelchair-accessible entrance, seating, toilet and parking.' },
   { q: 'What is the fee structure?', a: 'Please contact the school office for the current fee structure.' },
   { q: 'Can we visit the school before applying?', a: 'Absolutely — call or message us on WhatsApp and we’ll arrange a convenient time for a campus visit.' },
 ]

@@ -1,7 +1,6 @@
 import { Compass, Eye, Target } from 'lucide-react'
 import PageHero from '../components/ui/PageHero'
 import SectionHeading from '../components/ui/SectionHeading'
-import SaraswatiVandana from '../components/sections/SaraswatiVandana'
 import AboutIntro from '../components/sections/AboutIntro'
 import PrincipalMessage from '../components/sections/PrincipalMessage'
 import Leadership from '../components/sections/Leadership'
@@ -70,7 +69,6 @@ export default function About() {
         </div>
       </section>
 
-      <SaraswatiVandana />
       <Leadership />
       <PrincipalMessage showPhoto={false} />
       <AdmissionCTA />

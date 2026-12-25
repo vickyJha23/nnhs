@@ -100,7 +100,6 @@ export default function Footer() {
           <p>
             © {year} New National High School. All Rights Reserved.
             {!isPlaceholder(school.affiliationNumber) && <span> · {school.affiliationNumber}</span>}
-            <span> · Developed by Rajesh Jha</span>
           </p>
           <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-6">
             <ul className="flex gap-6">

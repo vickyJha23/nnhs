@@ -9,11 +9,11 @@ const yt = (id) => `https://www.youtube.com/shorts/${id}`
 
 export const events = [
   {
-    id: 'admissions-2026-27',
+    id: 'admissions-2027-28',
     type: 'Announcement',
     date: '',
-    dateLabel: 'Academic Year 2026–27',
-    title: 'Admissions Open for 2026–27',
+    dateLabel: 'Academic Year 2027–28',
+    title: 'Admissions Open for 2027–28',
     excerpt: 'Admissions are open from Nursery to Class 10 (English Medium, State Board). Enquire online, on WhatsApp or visit the school office.',
     image: school('girl-artwork', 'Student showing artwork in class'),
     link: '/admissions',

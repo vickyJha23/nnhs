@@ -182,7 +182,7 @@ export default function AdmissionPoster({ onClose, onEnquire }) {
               <Phone size={16} aria-hidden="true" /> Call
             </a>
           )}
-          <a href="/admissions-open-2026-27.png" download className={`${btn} col-span-2 border border-white/30 text-white hover:bg-white/10 sm:col-span-1`} aria-label="Download poster image">
+          <a href="/admissions-open-2027-28.png" download className={`${btn} col-span-2 border border-white/30 text-white hover:bg-white/10 sm:col-span-1`} aria-label="Download poster image">
             <Download size={16} aria-hidden="true" /> <span className="sm:hidden">Download poster</span>
           </a>
         </div>

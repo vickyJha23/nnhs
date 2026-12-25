@@ -23,7 +23,7 @@ export const facilities = [
     key: 'library',
     enabled: true,
     title: 'Library',
-    text: 'A growing library (389 books per UDISE+) where reading habits are built and curiosity is encouraged.',
+    text: 'A growing library where reading habits are built and curiosity is encouraged.',
     image: photo('library', 'Children reading in a school library (representative photo)'),
   },
   {

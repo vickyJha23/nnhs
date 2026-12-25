@@ -21,11 +21,7 @@ Requires Node 20+.
 
 ## Photos
 
-**Hero (top of the home page):** the school's own fancy-dress group photo, `public/images/school/fancy-dress-group.webp`. It is shown whole, with the headline below it. To change it, edit `heroPhoto` in `src/data/media.js` and use a wide landscape photo.
-
-**Maa Saraswati:** the painting is *"Saraswati on Hamsa"* (1895). It is in the **public domain** (from Wikimedia Commons) and is stored at `public/images/saraswati*.webp`.
-
-It appears **only on the About page**, in a calm, formal **Saraswati Vandana** section: the painting in a gold arch frame, the invocation, the Sanskrit shloka and its English meaning. That section has no sound and no animation beyond a gentle fade-in. The website plays no audio anywhere.
+**Hero (top of the home page):** a slideshow of the school's own photos (campus building and fancy-dress group). Edit `heroSlides` in `src/data/media.js`.
 
 **Everywhere else:**
 
@@ -43,11 +39,11 @@ Most images are frames from 1280×720 videos. For a sharper look, replace them o
 
 | What | When | Where to change it |
 |---|---|---|
-| **"Admissions Open 2026–27" poster** | appears **15 seconds after every page load** (open or refresh); an "Admissions 2026–27" side tab (desktop) and a button in the mobile menu reopen it anytime. It is a professionally laid-out portrait poster (`PosterArt` in `src/components/enquiry/AdmissionPoster.jsx`) with the action buttons below it | `POSTER_AFTER_SECONDS` in `src/components/enquiry/EnquiryContext.jsx` |
+| **"Admissions Open 2027–28" poster** | appears **15 seconds after the first page load, once per visit**; an "Admissions 2027–28" side tab (desktop) and a button in the mobile menu reopen it anytime. It is a professionally laid-out portrait poster (`PosterArt` in `src/components/enquiry/AdmissionPoster.jsx`) with the action buttons below it | `POSTER_AFTER_SECONDS` in `src/components/enquiry/EnquiryContext.jsx` |
 | **Quick enquiry form** | opens from every "Enquire Now" button, the mobile "Admission" button, and the poster's "Enquire" button | — |
 
 - The academic year comes from `school.academicYear`, and the poster appears only while `school.admissionsOpen` is `true`. Both are in `src/data/schoolData.js`.
-- A shareable 1800×2520px PNG of the poster is at `public/admissions-open-2026-27.png` (the Download button). Re-render it if you change the year or contact details.
+- A shareable 1800×2520px PNG of the poster is at `public/admissions-open-2027-28.png` (the Download button). Re-render it if you change the year or contact details.
 
 ## Student Zone
 
@@ -149,7 +145,7 @@ Each photo slot currently shows a branded placeholder that names the photo it ne
    ```
 4. Write a meaningful `alt`. Screen readers read it aloud, and Google Images uses it.
 
-**Hero photo:** edit `heroPhoto` in `src/data/media.js`.
+**Hero photo:** edit `heroSlides` in `src/data/media.js`.
 
 **Gallery:** add entries to `src/data/galleryData.js` with the photo's real `w` and `h` (its pixel size). This keeps every photo in its true proportions, so nothing is stretched or awkwardly cropped.
 

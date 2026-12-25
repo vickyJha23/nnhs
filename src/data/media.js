@@ -28,25 +28,23 @@ export const photo = (name, alt, extra = {}) => ({
   ...extra,
 })
 
-/** Home page hero — shown whole (never cropped), so keep it a wide landscape photo. */
-export const heroPhoto = school('fancy-dress-group', 'New National High School children in fancy dress, posing together on campus')
-
-/** Goddess Saraswati on her hamsa (swan) — painting, 1895, public domain (Wikimedia Commons). */
-export const saraswati = {
-  src: '/images/saraswati.webp',
-  srcSet: '/images/saraswati-sm.webp 640w, /images/saraswati.webp 1200w',
-  portrait: '/images/saraswati-portrait.webp',
-  alt: 'Goddess Saraswati seated on a lotus on her swan, holding the veena and books, beside a peacock and lotus pond',
-  credit: '“Saraswati on Hamsa”, 1895 painting (public domain)',
-}
+/**
+ * HERO SLIDES — the school's own photos. Use sharp landscape pictures,
+ * ideally 1920px wide or more, to add further slides.
+ */
+export const heroSlides = [
+  { caption: 'Our Campus', image: school('campus-building', 'The New National High School building in Boisar (W)') },
+  { caption: 'Our Students', image: school('fancy-dress-group', 'New National High School children in fancy dress, posing together') },
+]
 
 export const media = {
+  hero: heroSlides[0].image,
   aboutMain: school('science-exhibition', 'Students presenting a science experiment at the school science exhibition'),
   aboutSecondary: school('campus-building', 'The New National High School building in Boisar (W)'),
   academics: school('classroom', 'Students at their desks in a classroom'),
   admissions: school('girl-artwork', 'A student proudly showing her artwork in class'),
   studentLife: school('folk-dance', 'Students performing a folk dance at the Annual Day'),
-  contact: school('student-campus', 'Student in front of the New National High School building'),
+  contact: school('campus-building', 'The New National High School building in Boisar (W)'),
   facilities: school('sports-formation', 'Students forming a formation on the school ground'),
   gallery: school('celebration-crowd', 'Students celebrating together at school'),
   news: school('annual-day-stage', 'Annual Day stage at New National High School'),

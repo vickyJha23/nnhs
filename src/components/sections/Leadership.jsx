@@ -22,6 +22,7 @@ export default function Leadership() {
               />
               <div className="p-5 text-center">
                 <p className="text-[0.72rem] font-bold tracking-[0.18em] text-bronze-deep uppercase">{person.role}</p>
+                <blockquote className="mt-4 font-serif text-[1.02rem] leading-relaxed text-ink/80 italic">“{person.quote}”</blockquote>
               </div>
             </li>
           ))}

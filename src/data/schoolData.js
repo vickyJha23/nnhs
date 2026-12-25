@@ -38,7 +38,7 @@ export const school = {
   // ── Admissions ──────────────────────────────────────────────────────────────
   // Set to true ONLY when the school confirms admissions are open.
   admissionsOpen: true,
-  academicYear: '2026–27',
+  academicYear: '2027–28',
 
   // ── People ──────────────────────────────────────────────────────────────────
   principal: {
@@ -106,9 +106,13 @@ export const school = {
 
 /** Leadership cards on the About page. Positions only, no personal names. */
 export const leadership = [
-  { role: 'Founder & Chairman', photo: '/images/leadership/chairman.webp' },
-  { role: school.principal.title, photo: school.principal.photo },
-  { role: 'Principal, Primary Section', photo: '/images/leadership/principal-primary.webp' },
+  { role: 'Founder & Chairman', photo: '/images/leadership/chairman.webp',
+    // DRAFT quotes: each person should approve or replace their own before launch.
+    quote: 'A school is built not with bricks alone, but with the trust of families and the dreams of their children.' },
+  { role: school.principal.title, photo: school.principal.photo,
+    quote: 'Discipline and steady effort turn ability into achievement. We help every student prepare for the board exam and for life.' },
+  { role: 'Principal, Primary Section', photo: '/images/leadership/principal-primary.webp',
+    quote: 'Every little child learns in their own way. With patience and care, we help them discover the joy of learning.' },
 ]
 
 /** Years since establishment — derived from the crest, so always accurate. */
