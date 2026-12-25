@@ -3,6 +3,7 @@ import TrustBar from '../components/sections/TrustBar'
 import AboutIntro from '../components/sections/AboutIntro'
 import StatsBand from '../components/sections/StatsBand'
 import PrincipalMessage from '../components/sections/PrincipalMessage'
+import { media } from '../data/media'
 import WhyChoose from '../components/sections/WhyChoose'
 import AcademicsPreview from '../components/sections/AcademicsPreview'
 import FacilitiesPreview from '../components/sections/FacilitiesPreview'
@@ -33,7 +34,7 @@ export default function Home() {
     <>
       <Hero />
       <TrustBar />
-      <AboutIntro />
+      <AboutIntro image={media.aboutSecondary} imageRatio="4/3" />
       <StatsBand />
       <AcademicsPreview />
       <LearningJourney />

@@ -28,17 +28,14 @@ function YearsBadge() {
   )
 }
 
-export default function AboutIntro({ showButton = true, headingAs = 'h2' }) {
+export default function AboutIntro({ showButton = true, headingAs = 'h2', image = media.aboutMain, imageRatio = '4/5' }) {
   const Tag = headingAs
   return (
     <section className="section overflow-hidden" aria-labelledby="about-title">
       <div className="container-x grid items-center gap-16 lg:grid-cols-2 lg:gap-20">
           <div className="relative pr-4 sm:pr-10">
             <div data-reveal="image" className="overflow-hidden rounded-2xl">
-              <SmartImage image={media.aboutMain} ratio="4/5" />
-            </div>
-            <div className="absolute -top-6 -right-0 hidden w-[42%] overflow-hidden rounded-xl border-[6px] border-ivory shadow-xl sm:block" data-reveal>
-              <SmartImage image={media.aboutSecondary} ratio="1/1" />
+              <SmartImage image={image} ratio={imageRatio} />
             </div>
             <YearsBadge />
           </div>

@@ -14,26 +14,28 @@ const message = [
   'We see education as a partnership between school and home. I invite you to visit us, meet our teachers and see for yourself the care we put into every child’s journey.',
 ]
 
-export default function PrincipalMessage({ id = 'principal' }) {
+export default function PrincipalMessage({ id = 'principal', showPhoto = true }) {
   const p = school.principal
   return (
     <section id={id} className="section bg-sand" aria-labelledby="principal-title">
-      <div className="container-x grid items-center gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:gap-20">
-        <figure className="relative mx-auto mb-6 w-full max-w-md" data-reveal>
-          <div className="absolute -inset-3 rounded-[1.75rem] border border-bronze/30" aria-hidden="true" />
-          {p.photo ? (
-            <SmartImage image={{ src: p.photo, alt: `${p.title}, ${school.name}` }} ratio="3/4" className="rounded-3xl" />
-          ) : (
-            // Until the principal's photo is added, show the crest on a formal navy panel
-            <div className="bg-grain relative flex aspect-[3/4] items-center justify-center overflow-hidden rounded-3xl bg-crest-pattern">
-              <div className="absolute inset-[20%] rounded-full bg-bronze/25 blur-3xl" aria-hidden="true" />
-              <Crest width={190} className="relative drop-shadow-[0_24px_30px_rgb(0_0_0/0.5)]" />
-            </div>
-          )}
-          <figcaption className="absolute right-4 -bottom-6 left-4 rounded-xl bg-white px-5 py-4 text-center shadow-xl">
-            <p className="text-[0.72rem] font-bold tracking-[0.18em] text-bronze-deep uppercase">{p.title}</p>
-          </figcaption>
-        </figure>
+      <div className={`container-x ${showPhoto ? 'grid items-center gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:gap-20' : 'max-w-3xl'}`}>
+        {showPhoto && (
+          <figure className="relative mx-auto mb-6 w-full max-w-md" data-reveal>
+            <div className="absolute -inset-3 rounded-[1.75rem] border border-bronze/30" aria-hidden="true" />
+            {p.photo ? (
+              <SmartImage image={{ src: p.photo, alt: `${p.title}, ${school.name}` }} ratio="3/4" className="rounded-3xl" />
+            ) : (
+              // Until the principal's photo is added, show the crest on a formal navy panel
+              <div className="bg-grain relative flex aspect-[3/4] items-center justify-center overflow-hidden rounded-3xl bg-crest-pattern">
+                <div className="absolute inset-[20%] rounded-full bg-bronze/25 blur-3xl" aria-hidden="true" />
+                <Crest width={190} className="relative drop-shadow-[0_24px_30px_rgb(0_0_0/0.5)]" />
+              </div>
+            )}
+            <figcaption className="absolute right-4 -bottom-6 left-4 rounded-xl bg-white px-5 py-4 text-center shadow-xl">
+              <p className="text-[0.72rem] font-bold tracking-[0.18em] text-bronze-deep uppercase">{p.title}</p>
+            </figcaption>
+          </figure>
+        )}
 
         <div className="pt-8 lg:pt-0">
           <p className="eyebrow" data-reveal>

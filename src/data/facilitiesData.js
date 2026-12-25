@@ -31,7 +31,8 @@ export const facilities = [
     enabled: true,
     title: 'Smart Digital Classroom',
     text: 'Lessons brought alive on a digital screen — videos, diagrams and interactive content.',
-    image: school('smart-class', 'Teacher using a digital smart board in class'),
+    image: { src: '/videos/smart-class-lesson-poster.webp', alt: 'Smart-class lesson on an interactive digital board' },
+    video: '/videos/smart-class-lesson.mp4',
   },
   {
     key: 'science-lab',

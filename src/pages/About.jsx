@@ -6,7 +6,6 @@ import SaraswatiVandana from '../components/sections/SaraswatiVandana'
 import AboutIntro from '../components/sections/AboutIntro'
 import PrincipalMessage from '../components/sections/PrincipalMessage'
 import Leadership from '../components/sections/Leadership'
-import ClassroomVideo from '../components/sections/ClassroomVideo'
 import WhyChoose from '../components/sections/WhyChoose'
 import AdmissionCTA from '../components/sections/AdmissionCTA'
 import { media } from '../data/media'
@@ -113,9 +112,8 @@ export default function About() {
       </section>
 
       <SaraswatiVandana />
-      <ClassroomVideo />
       <Leadership />
-      <PrincipalMessage />
+      <PrincipalMessage showPhoto={false} />
       <WhyChoose />
       <AdmissionCTA />
     </>
